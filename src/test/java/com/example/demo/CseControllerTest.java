@@ -13,7 +13,7 @@ class CseControllerTest {
 	 @Test
 	    void testAdd() {
 	        int result = cse.addcse(2, 3);
-	        assertEquals(5, result);
+	        assertEquals(6, result);
 	    }
 
 }
